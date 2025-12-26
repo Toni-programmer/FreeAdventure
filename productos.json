@@ -1,0 +1,46 @@
+{
+  "productos": [
+    {
+      "nombre": "Casco escalada",
+      "descripcion": "Ideal para principiantes.",
+      "precio": 39.00,
+      "imagen": "./assets/image/casco_escalada.jpg"
+    },
+    {
+      "nombre": "Pies de gato",
+      "descripcion": "Son super comodos, tenemos en diferentes tallas.",
+      "precio": 35.70,
+      "imagen": "./assets/image/pies_de_gato.jpg"
+    },
+    {
+      "nombre": "Arnes de escalada",
+      "descripcion": "Con diferentes anclajes para mayor versatilidad.",
+      "precio": 65.00,
+      "imagen": "./assets/image/arnes_de_escalada.jpg"
+    },
+    {
+      "nombre": "Disipador via ferrata",
+      "descripcion": "Protección y seguridad.",
+      "precio": 89.99,
+      "imagen": "./assets/image/disipador_via_ferrata.jpg"
+    },
+    {
+      "nombre": "Cuerda de escalada",
+      "descripcion": "Cuerda ideal para asegurar y hacer descensos.",
+      "precio": 105.99,
+      "imagen": "./assets/image/cuerda_de_escalada.jpg"
+    },
+    {
+      "nombre": "Guantes para via ferrata",
+      "descripcion": "Diferentes tallas para un mayor confort.",
+      "precio": 35.60,
+      "imagen": "./assets/image/guantes_via_ferrata.jpg"
+    },
+    {
+      "nombre": "Gafas de sol deportivas",
+      "descripcion": "Ajustables y comodidad.",
+      "precio": 50.60,
+      "imagen": "./assets/image/gafas_de_sol.jpg"
+    }
+  ]
+}

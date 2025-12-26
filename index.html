@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreeAdventure</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="hero" role="banner" aria-label="Productos articulos de montaña"> 
+    <div class="hero__overlay">
+        <img 
+            class="hero__img" 
+            src="./assets/image/view sky.jpg" 
+            alt="cima de montaña bajo un cielo azul con nubes blancas" 
+            loading="eager" 
+            fetchpriority="high"  <!-- Imagen de fondo con alta prioridad de carga -->  
+        >
+        <div class="hero__content container">
+            <h1 class="hero__title">Artículos de montaña</h1>
+            <p class="hero__subtitle">Prepárate para tu próxima aventura</p>
+            <button id="btn-mostrar" class="btn btn--cta" type="button">Mostrar productos</button> <!-- Botón para mostrar productos -->
+        </div>
+    </div>
+    </header>
+    
+    <main class="container">
+    <section id="productos" class="grid" aria-label="Listado de articulos"></section>
+    </main>
+
+    <!-- Modal para mostrar imagen una vez que hacemos click en el producto -->
+<div id="modal" class= "modal">
+  <span id="modal-close" class="modal__close">&times;</span>
+  <img id="modal-img" class="modal__img" alt="Imagen del producto">
+</div>
+
+     <footer class="footer">
+    <div class="container">
+        <p class="phrase__celebrate"> Al escalar, no es una montaña la que conquistamos, si no a nosotros mismos (Sir Edmund Hillary)</p>
+      <small>&copy; 2025 Antonio Sánchez Rincón. All rights reserved</small>
+    </div>
+  </footer>
+    <script src="./app.js"></script>
+</body>
+</html>
